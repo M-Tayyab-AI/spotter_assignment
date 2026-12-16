@@ -16,7 +16,7 @@ into Nov-Dec, which the training data never covers.
 | `validation_predictions.csv` | `load_id,predicted_rate` for all 12,000 validation loads |
 | `data/december_chart_inputs.csv` | December inputs with `predicted_rate` filled |
 | `scorer_results/candidate_december.png` | Chart from Spotter's `score.py` |
-| `reports/Spotter_Freight_Rate_Report.docx` | Report: findings, data quality, split and validation, model, December chart |
+| `reports/Spotter_Freight_Rate_Report.pdf` | Report: findings, data quality, split and validation, model, December chart (PDF of the `.docx`) |
 
 ## Run it
 

@@ -1,0 +1,33 @@
+{
+  "outliers_total": 677,
+  "outliers_low": 337,
+  "outliers_high": 340,
+  "outlier_rate_pct": 1.4104166666666667,
+  "hidden_cities_cold_start": [
+    "Grand Rapids",
+    "Oklahoma City",
+    "Fresno",
+    "Cincinnati",
+    "Los Angeles",
+    "Phoenix",
+    "Baltimore",
+    "Tampa"
+  ],
+  "market_coefficients_by_fold": {
+    "A: Jan-Jun -> Jul-Aug": {
+      "log_market_index": 0.1311,
+      "years_since_start": 0.0988,
+      "quarter_end_ramp": 0.035
+    },
+    "B: Jan-Aug -> Sep-Oct": {
+      "log_market_index": 0.1596,
+      "years_since_start": 0.0652,
+      "quarter_end_ramp": 0.0395
+    }
+  },
+  "market_coefficients_full": {
+    "log_market_index": 0.15230250985845115,
+    "years_since_start": 0.07239644882776743,
+    "quarter_end_ramp": 0.038749155873202074
+  }
+}

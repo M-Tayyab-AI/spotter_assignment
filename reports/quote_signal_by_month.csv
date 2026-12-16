@@ -1,0 +1,13 @@
+month,compared_with,n,corr
+1,actual rate per mile,4837,0.9962191714700377
+2,actual rate per mile,4280,0.9961406925038971
+3,actual rate per mile,4965,0.9967119738319601
+4,actual rate per mile,4753,-0.9931901724456997
+5,actual rate per mile,4851,-0.9938143756824386
+6,actual rate per mile,4720,0.9970366767920791
+7,actual rate per mile,4847,-0.9936762394341649
+8,actual rate per mile,4691,-0.020411178056774386
+9,actual rate per mile,4606,0.9969095694445341
+10,actual rate per mile,4773,-0.9937614018986908
+11,model rate per mile,5836,-4.958015094191661e-05
+12,model rate per mile,6164,-0.016374399063285736
